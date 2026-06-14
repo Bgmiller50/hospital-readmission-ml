@@ -1,0 +1,19 @@
+{
+  "metrics": {
+    "threshold": 0.31,
+    "sensitivity": 0.6966094231616028,
+    "specificity": 0.5690980478902837,
+    "ppv": 0.168764668231278,
+    "npv": 0.9372495446265938,
+    "tp": 1582,
+    "fp": 7792,
+    "tn": 10291,
+    "fn": 689,
+    "roc_auc": 0.681725512816495
+  },
+  "figures": {
+    "roc": "reports/figures/roc_curve.png",
+    "confusion_matrix": "reports/figures/confusion_matrix.png",
+    "calibration": "reports/figures/calibration_curve.png"
+  }
+}

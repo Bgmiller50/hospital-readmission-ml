@@ -1,0 +1,256 @@
+{
+  "top_features": [
+    {
+      "importance": 0.08258973023398622,
+      "feature": "num__num_lab_procedures"
+    },
+    {
+      "importance": 0.07682175844885682,
+      "feature": "num__number_inpatient"
+    },
+    {
+      "importance": 0.07177569525601024,
+      "feature": "num__num_medications"
+    },
+    {
+      "importance": 0.05355214022588251,
+      "feature": "num__time_in_hospital"
+    },
+    {
+      "importance": 0.04224622998008603,
+      "feature": "num__age_mid"
+    },
+    {
+      "importance": 0.038035365800608366,
+      "feature": "num__number_diagnoses"
+    },
+    {
+      "importance": 0.03572238533554442,
+      "feature": "num__num_procedures"
+    },
+    {
+      "importance": 0.018757801385274032,
+      "feature": "cat__discharge_disposition_id_1"
+    },
+    {
+      "importance": 0.016114126005308572,
+      "feature": "num__number_outpatient"
+    },
+    {
+      "importance": 0.015907336850534602,
+      "feature": "num__number_emergency"
+    },
+    {
+      "importance": 0.014551740714341822,
+      "feature": "cat__diag_1_group_4"
+    },
+    {
+      "importance": 0.014546181086158756,
+      "feature": "cat__diag_2_group_4"
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.05,
+      "sensitivity": 1.0,
+      "specificity": 0.001,
+      "ppv": 0.112,
+      "npv": 1.0,
+      "tp": 2271,
+      "fp": 18056,
+      "tn": 27,
+      "fn": 0
+    },
+    {
+      "threshold": 0.1,
+      "sensitivity": 1.0,
+      "specificity": 0.016,
+      "ppv": 0.113,
+      "npv": 0.997,
+      "tp": 2270,
+      "fp": 17786,
+      "tn": 297,
+      "fn": 1
+    },
+    {
+      "threshold": 0.15,
+      "sensitivity": 0.989,
+      "specificity": 0.059,
+      "ppv": 0.117,
+      "npv": 0.977,
+      "tp": 2246,
+      "fp": 17011,
+      "tn": 1072,
+      "fn": 25
+    },
+    {
+      "threshold": 0.2,
+      "sensitivity": 0.948,
+      "specificity": 0.172,
+      "ppv": 0.126,
+      "npv": 0.963,
+      "tp": 2153,
+      "fp": 14981,
+      "tn": 3102,
+      "fn": 118
+    },
+    {
+      "threshold": 0.25,
+      "sensitivity": 0.856,
+      "specificity": 0.343,
+      "ppv": 0.141,
+      "npv": 0.95,
+      "tp": 1943,
+      "fp": 11886,
+      "tn": 6197,
+      "fn": 328
+    },
+    {
+      "threshold": 0.3,
+      "sensitivity": 0.727,
+      "specificity": 0.534,
+      "ppv": 0.164,
+      "npv": 0.94,
+      "tp": 1650,
+      "fp": 8434,
+      "tn": 9649,
+      "fn": 621
+    },
+    {
+      "threshold": 0.35,
+      "sensitivity": 0.555,
+      "specificity": 0.703,
+      "ppv": 0.19,
+      "npv": 0.926,
+      "tp": 1261,
+      "fp": 5374,
+      "tn": 12709,
+      "fn": 1010
+    },
+    {
+      "threshold": 0.4,
+      "sensitivity": 0.379,
+      "specificity": 0.829,
+      "ppv": 0.218,
+      "npv": 0.914,
+      "tp": 861,
+      "fp": 3094,
+      "tn": 14989,
+      "fn": 1410
+    },
+    {
+      "threshold": 0.45,
+      "sensitivity": 0.255,
+      "specificity": 0.911,
+      "ppv": 0.265,
+      "npv": 0.907,
+      "tp": 579,
+      "fp": 1603,
+      "tn": 16480,
+      "fn": 1692
+    },
+    {
+      "threshold": 0.5,
+      "sensitivity": 0.153,
+      "specificity": 0.959,
+      "ppv": 0.32,
+      "npv": 0.9,
+      "tp": 347,
+      "fp": 739,
+      "tn": 17344,
+      "fn": 1924
+    },
+    {
+      "threshold": 0.55,
+      "sensitivity": 0.085,
+      "specificity": 0.984,
+      "ppv": 0.394,
+      "npv": 0.895,
+      "tp": 194,
+      "fp": 298,
+      "tn": 17785,
+      "fn": 2077
+    },
+    {
+      "threshold": 0.6,
+      "sensitivity": 0.047,
+      "specificity": 0.995,
+      "ppv": 0.519,
+      "npv": 0.893,
+      "tp": 107,
+      "fp": 99,
+      "tn": 17984,
+      "fn": 2164
+    },
+    {
+      "threshold": 0.65,
+      "sensitivity": 0.023,
+      "specificity": 0.998,
+      "ppv": 0.616,
+      "npv": 0.891,
+      "tp": 53,
+      "fp": 33,
+      "tn": 18050,
+      "fn": 2218
+    },
+    {
+      "threshold": 0.7,
+      "sensitivity": 0.009,
+      "specificity": 1.0,
+      "ppv": 0.769,
+      "npv": 0.889,
+      "tp": 20,
+      "fp": 6,
+      "tn": 18077,
+      "fn": 2251
+    },
+    {
+      "threshold": 0.75,
+      "sensitivity": 0.002,
+      "specificity": 1.0,
+      "ppv": 0.714,
+      "npv": 0.889,
+      "tp": 5,
+      "fp": 2,
+      "tn": 18081,
+      "fn": 2266
+    },
+    {
+      "threshold": 0.8,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "ppv": 0.0,
+      "npv": 0.888,
+      "tp": 0,
+      "fp": 1,
+      "tn": 18082,
+      "fn": 2271
+    },
+    {
+      "threshold": 0.85,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "ppv": 0.0,
+      "npv": 0.888,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18083,
+      "fn": 2271
+    },
+    {
+      "threshold": 0.9,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "ppv": 0.0,
+      "npv": 0.888,
+      "tp": 0,
+      "fp": 0,
+      "tn": 18083,
+      "fn": 2271
+    }
+  ],
+  "figures": {
+    "feature_importance": "reports/figures/feature_importance.png",
+    "threshold_sensitivity": "reports/figures/threshold_sensitivity.png"
+  }
+}

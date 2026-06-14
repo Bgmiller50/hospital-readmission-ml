@@ -1,0 +1,68 @@
+{
+  "best_model": "random_forest",
+  "best_roc_auc": 0.681725512816495,
+  "cv_roc_auc_mean": 0.6713776044338061,
+  "cv_roc_auc_std": 0.0040592321242699245,
+  "model_comparison": {
+    "logistic_regression": {
+      "roc_auc": 0.6724826977555644,
+      "cv_roc_auc_mean": 0.662954955828593,
+      "cv_roc_auc_std": 0.001774366023501096,
+      "cv_scores": [
+        0.6615442232944294,
+        0.6661844131181179,
+        0.6628928575437152,
+        0.6630188710114046,
+        0.6611344141752976
+      ]
+    },
+    "random_forest": {
+      "roc_auc": 0.681725512816495,
+      "cv_roc_auc_mean": 0.6713776044338061,
+      "cv_roc_auc_std": 0.0040592321242699245,
+      "cv_scores": [
+        0.6694984257394847,
+        0.6764976877915928,
+        0.6646088398523678,
+        0.672593269275219,
+        0.6736897995103661
+      ]
+    }
+  },
+  "n_train": 81412,
+  "n_test": 20354,
+  "readmit_rate_train": 0.11160516877118852,
+  "feature_columns": [
+    "age_mid",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "race",
+    "gender",
+    "admission_type_id",
+    "discharge_disposition_id",
+    "admission_source_id",
+    "payer_code",
+    "medical_specialty",
+    "diag_1_group",
+    "diag_2_group",
+    "diag_3_group",
+    "max_glu_serum",
+    "A1Cresult",
+    "change",
+    "diabetesMed",
+    "metformin",
+    "insulin",
+    "glipizide",
+    "glyburide",
+    "pioglitazone",
+    "rosiglitazone"
+  ],
+  "random_state": 42,
+  "test_size": 0.2
+}

@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "n_rows": 101766,
+    "n_encounters": 101766,
+    "n_features": 29,
+    "readmit_30d_rate_pct": 11.16,
+    "missing_counts": {
+      "race": 2273,
+      "payer_code": 40256,
+      "max_glu_serum": 96420,
+      "A1Cresult": 84748
+    },
+    "missing_pct": {
+      "race": 2.23,
+      "payer_code": 39.56,
+      "max_glu_serum": 94.75,
+      "A1Cresult": 83.28
+    },
+    "target_counts": {
+      "0": 90409,
+      "1": 11357
+    },
+    "target_pct": {
+      "0": 88.8,
+      "1": 11.2
+    },
+    "median_los_days": 4.0,
+    "median_medications": 15.0
+  },
+  "figures": {
+    "readmission_balance": "reports/figures/readmission_balance.png",
+    "los_by_readmission": "reports/figures/los_by_readmission.png",
+    "prior_utilization": "reports/figures/prior_utilization.png",
+    "readmit_by_specialty": "reports/figures/readmit_by_specialty.png",
+    "medications_by_readmission": "reports/figures/medications_by_readmission.png"
+  }
+}

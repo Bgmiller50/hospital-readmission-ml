@@ -1,0 +1,68 @@
+{
+  "queries": {
+    "01_readmission_by_demographics.sql": [
+      {
+        "race": "AfricanAmerican",
+        "gender": "Female",
+        "encounters": 609,
+        "readmit_30d_rate_pct": 51.56,
+        "avg_los_days": 4.8
+      },
+      {
+        "race": "Caucasian",
+        "gender": "Male",
+        "encounters": 1751,
+        "readmit_30d_rate_pct": 50.83,
+        "avg_los_days": 4.4
+      },
+      {
+        "race": "Caucasian",
+        "gender": "Female",
+        "encounters": 1982,
+        "readmit_30d_rate_pct": 50.15,
+        "avg_los_days": 4.5
+      }
+    ],
+    "02_utilization_by_payer.sql": [
+      {
+        "payer_code": "Unknown",
+        "encounters": 1975,
+        "readmit_30d_rate_pct": 52.35,
+        "avg_ed_visits_prior_year": 0.13,
+        "avg_inpatient_visits_prior_year": 0.86,
+        "avg_medications": 16.1
+      },
+      {
+        "payer_code": "MC",
+        "encounters": 1653,
+        "readmit_30d_rate_pct": 50.57,
+        "avg_ed_visits_prior_year": 0.27,
+        "avg_inpatient_visits_prior_year": 0.91,
+        "avg_medications": 16.9
+      }
+    ],
+    "03_los_readmission_buckets.sql": [
+      {
+        "los_bucket": "1-3 days",
+        "encounters": 2345,
+        "readmit_30d_rate_pct": 46.95,
+        "avg_medications": 13.1,
+        "avg_diagnoses": 7.2
+      },
+      {
+        "los_bucket": "4-7 days",
+        "encounters": 1862,
+        "readmit_30d_rate_pct": 51.34,
+        "avg_medications": 17.4,
+        "avg_diagnoses": 7.7
+      },
+      {
+        "los_bucket": "8-14 days",
+        "encounters": 793,
+        "readmit_30d_rate_pct": 55.86,
+        "avg_medications": 22.9,
+        "avg_diagnoses": 8.1
+      }
+    ]
+  }
+}
