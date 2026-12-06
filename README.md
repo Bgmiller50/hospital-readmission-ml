@@ -1,5 +1,7 @@
 # Hospital 30-Day Readmission Prediction
 
+[![CI](https://github.com/Bgmiller50/hospital-readmission-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/Bgmiller50/hospital-readmission-ml/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)]()
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E)]()
 [![SQL](https://img.shields.io/badge/SQL-DuckDB-blue)]()
@@ -92,6 +94,25 @@ hospital-readmission-ml/
 - **Scale** — 100K+ rows vs. smaller clinical ML demos
 - **SQL + Python** — mirrors real analyst workflows (DuckDB + scikit-learn)
 - **Honest metrics** — imbalanced outcome with realistic ROC-AUC (~0.68)
+
+---
+
+## Limitations
+
+- **Modest discrimination.** A test ROC-AUC of ~0.68 is typical for readmission prediction from administrative data, but it means the model ranks risk only moderately better than chance. It is useful for prioritizing outreach, not for confident individual predictions.
+- **Low precision.** With an 11.2% base rate, the Youden threshold catches 69.7% of readmissions but only 16.9% of flagged patients are actually readmitted (PPV), so most alerts are false alarms.
+- **Limited signal in the data.** Administrative fields only: no clinical notes, vitals, detailed labs, social determinants, or post-discharge follow-up — the factors that often drive readmission.
+- **Narrow, dated cohort.** Diabetic encounters from 130 US hospitals in 1999–2008; coding practices and care patterns have changed since, and results may not transfer to other populations.
+- **Encounter-level split.** Patients can appear in both train and test sets, which may make the test metrics slightly optimistic.
+- **Not externally validated** and not calibrated for any specific hospital's workflow.
+
+---
+
+## More projects
+
+- [Heart Disease Prediction](https://github.com/Bgmiller50/heart-disease-ml)
+- [Customer Churn Prediction](https://github.com/Bgmiller50/customer-churn-ml)
+- [Bike Demand Forecasting](https://github.com/Bgmiller50/bike-demand-forecasting)
 
 ---
 

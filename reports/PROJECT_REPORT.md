@@ -102,10 +102,13 @@ Full results: `reports/sql_analytics.json`
 
 ## 8. Limitations
 
+- Modest discrimination (ROC-AUC ~0.68) — suitable for prioritizing outreach, not confident individual predictions
 - Administrative data only — no clinical notes or labs beyond summary fields
 - Single condition cohort (diabetes)
-- Class imbalance limits precision at screening-style thresholds
+- Class imbalance limits precision at screening-style thresholds (PPV 16.9%)
 - 1999–2008 data — temporal and coding drift
+- Random encounter-level split — repeat patients can appear in both train and test, so test metrics may be slightly optimistic
+- No external validation on another hospital system
 
 ---
 
